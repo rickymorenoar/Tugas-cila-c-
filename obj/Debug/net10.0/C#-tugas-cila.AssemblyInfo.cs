@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("C#-tugas-cila")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ee7178689d16b7fab221b5478b782ef0fca5c914")]
 [assembly: System.Reflection.AssemblyProductAttribute("C#-tugas-cila")]
 [assembly: System.Reflection.AssemblyTitleAttribute("C#-tugas-cila")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

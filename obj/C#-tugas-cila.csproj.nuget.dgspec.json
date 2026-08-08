@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\MyPC PRO\\Documents\\C#-tugas-cila\\C#-tugas-cila.csproj": {}
+    "C:\\Users\\Ricky Moreno\\Tugas-cila-c-\\C#-tugas-cila.csproj": {}
   },
   "projects": {
-    "C:\\Users\\MyPC PRO\\Documents\\C#-tugas-cila\\C#-tugas-cila.csproj": {
+    "C:\\Users\\Ricky Moreno\\Tugas-cila-c-\\C#-tugas-cila.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\MyPC PRO\\Documents\\C#-tugas-cila\\C#-tugas-cila.csproj",
+        "projectUniqueName": "C:\\Users\\Ricky Moreno\\Tugas-cila-c-\\C#-tugas-cila.csproj",
         "projectName": "C#-tugas-cila",
-        "projectPath": "C:\\Users\\MyPC PRO\\Documents\\C#-tugas-cila\\C#-tugas-cila.csproj",
-        "packagesPath": "C:\\Users\\MyPC PRO\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\MyPC PRO\\Documents\\C#-tugas-cila\\obj\\",
+        "projectPath": "C:\\Users\\Ricky Moreno\\Tugas-cila-c-\\C#-tugas-cila.csproj",
+        "packagesPath": "C:\\Users\\Ricky Moreno\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Ricky Moreno\\Tugas-cila-c-\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\MyPC PRO\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Ricky Moreno\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"

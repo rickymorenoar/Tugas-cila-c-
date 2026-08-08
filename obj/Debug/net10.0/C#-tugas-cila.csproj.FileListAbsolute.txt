@@ -1,0 +1,15 @@
+C:\Users\Ricky Moreno\Tugas-cila-c-\bin\Debug\net10.0\C#-tugas-cila.exe
+C:\Users\Ricky Moreno\Tugas-cila-c-\bin\Debug\net10.0\C#-tugas-cila.deps.json
+C:\Users\Ricky Moreno\Tugas-cila-c-\bin\Debug\net10.0\C#-tugas-cila.runtimeconfig.json
+C:\Users\Ricky Moreno\Tugas-cila-c-\bin\Debug\net10.0\C#-tugas-cila.dll
+C:\Users\Ricky Moreno\Tugas-cila-c-\bin\Debug\net10.0\C#-tugas-cila.pdb
+C:\Users\Ricky Moreno\Tugas-cila-c-\obj\Debug\net10.0\C#-tugas-cila.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ricky Moreno\Tugas-cila-c-\obj\Debug\net10.0\C#-tugas-cila.AssemblyInfoInputs.cache
+C:\Users\Ricky Moreno\Tugas-cila-c-\obj\Debug\net10.0\C#-tugas-cila.AssemblyInfo.cs
+C:\Users\Ricky Moreno\Tugas-cila-c-\obj\Debug\net10.0\C#-tugas-cila.csproj.CoreCompileInputs.cache
+C:\Users\Ricky Moreno\Tugas-cila-c-\obj\Debug\net10.0\C#-tugas-cila.sourcelink.json
+C:\Users\Ricky Moreno\Tugas-cila-c-\obj\Debug\net10.0\C#-tugas-cila.dll
+C:\Users\Ricky Moreno\Tugas-cila-c-\obj\Debug\net10.0\refint\C#-tugas-cila.dll
+C:\Users\Ricky Moreno\Tugas-cila-c-\obj\Debug\net10.0\C#-tugas-cila.pdb
+C:\Users\Ricky Moreno\Tugas-cila-c-\obj\Debug\net10.0\C#-tugas-cila.genruntimeconfig.cache
+C:\Users\Ricky Moreno\Tugas-cila-c-\obj\Debug\net10.0\ref\C#-tugas-cila.dll
